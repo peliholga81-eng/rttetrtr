@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Профессиональное портфолио: образование, цифровые проекты, интерактивные разработки и профессиональные интересы.">
+<meta name="theme-color" content="#101024">
+<title>Профессиональное портфолио</title>
+<style>
+:root{--bg:#0b0b19;--surface:#15152b;--surface2:#1d1d38;--ink:#f6f5ff;--muted:#b5b3d0;--line:#ffffff1c;--purple:#a78bfa;--blue:#60a5fa;--cyan:#5eead4;--pink:#f472b6;--yellow:#fbbf24;--shadow:0 22px 70px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.gradient-text{background:linear-gradient(100deg,var(--purple),var(--blue),var(--cyan),var(--pink));background-size:220% auto;color:transparent;background-clip:text;-webkit-background-clip:text;animation:shine 8s linear infinite}@keyframes shine{to{background-position:220% center}}.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.32;pointer-events:none;animation:float 10s ease-in-out infinite}.orb.one{width:320px;height:320px;background:#7c3aed;top:90px;right:-120px}.orb.two{width:240px;height:240px;background:#0891b2;top:560px;left:-140px;animation-delay:-4s}@keyframes float{50%{transform:translate(22px,-28px) scale(1.08)}}header{position:sticky;top:0;z-index:10;background:#0b0b19d9;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:900;letter-spacing:-.06em;font-size:21px}.logo span{color:var(--cyan)}.navlinks{display:flex;align-items:center;gap:23px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:9px 12px}.menu{display:none}.hero{position:relative;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:55px;padding:105px 0 90px;min-height:620px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.17em;font-weight:800;color:var(--cyan)}.status{display:inline-flex;align-items:center;gap:9px;border:1px solid #5eead455;border-radius:99px;padding:7px 13px;color:#b8fff3;background:#5eead40d;font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}h1{font-size:clamp(48px,7vw,88px);line-height:.99;letter-spacing:-.07em;margin:25px 0 22px}.hero p{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:13px;border:1px solid var(--line);font-weight:750;transition:.25s}.btn.primary{background:linear-gradient(110deg,#7c3aed,#2563eb);border:0;box-shadow:0 10px 30px #4f46e555}.btn:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0004}.visual{position:relative;min-height:390px;display:grid;place-items:center}.halo{width:min(340px,75vw);aspect-ratio:1;border-radius:50%;background:conic-gradient(from 20deg,var(--purple),var(--blue),var(--cyan),var(--pink),var(--purple));padding:2px;animation:spin 24s linear infinite;box-shadow:0 0 80px #7c3aed35}.halo-inner{height:100%;border-radius:50%;background:radial-gradient(circle at 35% 25%,#29234c,#111126 68%);display:grid;place-items:center;text-align:center}.halo-inner strong{font-size:100px;letter-spacing:-.1em;background:linear-gradient(130deg,var(--purple),var(--cyan));color:transparent;background-clip:text}.halo-inner small{display:block;color:var(--muted);letter-spacing:.14em;font-size:11px;text-transform:uppercase;margin-top:-12px}@keyframes spin{to{transform:rotate(360deg)}}.float-card{position:absolute;background:#1b1b34eF;border:1px solid var(--line);padding:12px 15px;border-radius:15px;box-shadow:var(--shadow);font-size:13px;animation:float 6s ease-in-out infinite}.float-card b{display:block;font-size:16px}.fc1{top:42px;right:0}.fc2{bottom:45px;left:0;animation-delay:-2s}.section{padding:78px 0;border-top:1px solid var(--line);position:relative}.section-head{max-width:700px;margin-bottom:34px}.section h2{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.05em;margin:10px 0 14px}.lead{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:linear-gradient(145deg,#1b1b36,#121225);border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:var(--shadow)}.panel p{color:var(--muted)}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chip{font-size:12px;padding:6px 11px;border:1px solid var(--line);border-radius:99px;color:#d9d6f5;background:#ffffff08}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.fact{padding:18px;border-radius:16px;background:#ffffff08;border:1px solid var(--line)}.fact strong{font-size:20px;display:block;color:var(--cyan)}.fact span{font-size:12px;color:var(--muted)}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:21px}.skill h3{margin:0 0 13px;font-size:17px}.skill p{color:var(--muted);font-size:13px;margin:0 0 15px}.meter{height:7px;background:#ffffff13;border-radius:20px;overflow:hidden}.meter span{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--purple),var(--cyan));border-radius:20px;transform:scaleX(0);transform-origin:left;transition:transform 1.2s ease}.revealed .meter span{transform:scaleX(1)}.note{font-size:12px;color:var(--muted);margin-top:18px}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.28s}.project:hover{transform:translateY(-7px);border-color:#a78bfa88;box-shadow:var(--shadow)}.project-top{height:150px;display:grid;place-items:center;position:relative;overflow:hidden}.project-top:before,.project-top:after{content:"";position:absolute;border:1px solid #ffffff55;border-radius:50%;width:170px;height:170px}.project-top:after{width:115px;height:115px}.project-top span{font-size:46px;z-index:1;filter:drop-shadow(0 8px 15px #0003)}.p1{background:linear-gradient(130deg,#4c1d95,#2563eb)}.p2{background:linear-gradient(130deg,#075985,#0f766e)}.p3{background:linear-gradient(130deg,#9d174d,#7c3aed)}.p4{background:linear-gradient(130deg,#92400e,#b45309)}.project-body{padding:22px}.project-body h3{font-size:21px;margin:0 0 8px}.project-body p{color:var(--muted);font-size:14px;margin:0 0 15px}.project-type{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);font-weight:800}.timeline{position:relative;padding-left:28px;display:grid;gap:18px}.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--purple),var(--cyan))}.time-item{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:19px 21px}.time-item:before{content:"";position:absolute;left:-27px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}.time-item h3{margin:0;font-size:17px}.time-item p{margin:5px 0 0;color:var(--muted);font-size:14px}.infographic{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.info-card{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:25px 18px}.ring{--pct:75;width:116px;height:116px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:conic-gradient(var(--cyan) calc(var(--pct)*1%),#ffffff15 0);position:relative}.ring:before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--surface)}.ring b{position:relative;font-size:24px}.info-card h3{font-size:16px;margin:0}.info-card p{font-size:12px;color:var(--muted);margin:5px 0 0}.contact{background:linear-gradient(125deg,#31205d,#172e59 55%,#0d4a55);border:1px solid #ffffff25;border-radius:26px;padding:clamp(25px,5vw,55px);position:relative;overflow:hidden}.contact:after{content:"✦";position:absolute;right:7%;top:0;font-size:170px;color:#ffffff0c}.contact h2{max-width:650px}.contact p{color:#d0d5ef;max-width:600px}.footer{padding:28px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.to-top{position:fixed;right:22px;bottom:22px;width:45px;height:45px;border-radius:14px;border:1px solid var(--line);background:#252545;color:white;display:none;z-index:8}.to-top.show{display:block}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:20px}.visual{min-height:320px}.halo{width:280px}.halo-inner strong{font-size:82px}.skill-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.navlinks a{font-size:12px}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}.nav{min-height:65px}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;padding:18px 22px;background:#111126;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:inline-flex;background:var(--surface);color:white;border:1px solid var(--line);padding:8px 11px;border-radius:10px}.hero{padding-top:65px;min-height:auto}h1{font-size:53px}.hero p{font-size:16px}.visual{min-height:290px}.halo{width:250px}.fc1{right:0;top:18px}.fc2{left:0;bottom:20px}.section{padding:58px 0}.about-grid,.project-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr}.infographic{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="orb one"></div><div class="orb two"></div>
+<header><div class="wrap nav">
+<a class="logo" href="#top">портфолио<span>✦</span></a>
+<button class="menu" id="menu" aria-label="Открыть меню" aria-expanded="false">☰</button>
+<nav class="navlinks" id="navlinks" aria-label="Основная навигация">
+<a href="#about">Обо мне</a><a href="#skills">Навыки</a><a href="#projects">Проекты</a><a href="#path">Путь</a><a href="#contact">Контакты</a>
+<button class="theme" id="theme" type="button" aria-pressed="false">☼ Тема</button>
+</nav></div></header>
+<main class="wrap" id="top">
+<section class="hero">
+<div class="reveal">
+<span class="status"><i class="dot"></i> Профессиональное портфолио</span>
+<h1>Создаю.<br><span class="gradient-text">Обучаю.</span><br>Вдохновляю.</h1>
+<p>Преподаватель и организатор образовательных инициатив. Разрабатываю цифровые учебные материалы, интерактивные сайты и творческие проекты для обучения.</p>
+<div class="actions"><a class="btn primary" href="#projects">Смотреть проекты <span>↗</span></a><a class="btn" href="#about">Обо мне ↓</a></div>
+</div>
+<div class="visual reveal" aria-label="Графический элемент портфолио">
+<div class="halo"><div class="halo-inner"><div><strong>✦</strong><small>идеи · технологии · образование</small></div></div></div>
+<div class="float-card fc1">💡 <b>Цифровые идеи</b><span style="color:var(--muted)">От замысла к практике</span></div>
+<div class="float-card fc2">🎨 <b>Творческий подход</b><span style="color:var(--muted)">Интерактивное обучение</span></div>
+</div>
+</section>
+
+<section class="section reveal" id="about">
+<div class="section-head"><span class="eyebrow">01 / Обо мне</span><h2>Образование встречается <span class="gradient-text">с технологиями.</span></h2><p class="lead">Профессиональная деятельность связана с подготовкой учебных материалов, организацией образовательных событий и созданием цифровой среды для студентов.</p></div>
+<div class="about-grid">
+<div class="panel"><h3>Мой подход</h3><p>Сочетаю практическое обучение, визуальную подачу информации и цифровые инструменты. Мне интересны проекты, которые помогают студентам учиться через действие, исследование и творчество.</p><div class="chips"><span class="chip">Практико-ориентированное обучение</span><span class="chip">Цифровое образование</span><span class="chip">Интерактивные проекты</span><span class="chip">Творческие задания</span></div></div>
+<div class="panel"><h3>Профессиональный профиль</h3><div class="facts"><div class="fact"><strong>ТиПО</strong><span>Техническое и профессиональное образование</span></div><div class="fact"><strong>EdTech</strong><span>Цифровые инструменты обучения</span></div><div class="fact"><strong>Web</strong><span>Интерактивные сайты и страницы</span></div><div class="fact"><strong>AI</strong><span>Изучение и применение ИИ-инструментов</span></div></div></div>
+</div>
+</section>
+
+<section class="section reveal" id="skills">
+<div class="section-head"><span class="eyebrow">02 / Инструменты</span><h2>Мой <span class="gradient-text">цифровой набор.</span></h2><p class="lead">Направления и инструменты, которые встречаются в учебной и проектной работе. Уровни владения не указаны, чтобы не приписывать неподтверждённые оценки.</p></div>
+<div class="skill-grid">
+<div class="skill"><h3>🌐 Веб-разработка</h3><p>Создание страниц и интерактивных учебных сайтов</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div>
+<div class="skill"><h3>🎨 Дизайн и визуализация</h3><p>Подготовка визуальных и учебных материалов</p><div class="chips"><span class="chip">Canva</span><span class="chip">Figma</span><span class="chip">PowerPoint</span></div></div>
+<div class="skill"><h3>🤖 Искусственный интеллект</h3><p>Изучение ИИ и его применения в образовании</p><div class="chips"><span class="chip">ИИ-инструменты</span><span class="chip">Промпт-дизайн</span></div></div>
+<div class="skill"><h3>🧩 Интерактивное обучение</h3><p>Создание заданий, игровых механик и цифровых активностей</p><div class="chips"><span class="chip">Genially</span><span class="chip">MIT App Inventor</span></div></div>
+<div class="skill"><h3>📊 Офисные и облачные сервисы</h3><p>Работа с документами, таблицами и онлайн-средой</p><div class="chips"><span class="chip">Excel</span><span class="chip">Word</span><span class="chip">Google</span></div></div>
+<div class="skill"><h3>🎬 Мультимедиа</h3><p>Учебные материалы, графика и анимационные проекты</p><div class="chips"><span class="chip">Blender</span><span class="chip">Монтаж видео</span><span class="chip">Stop Motion</span></div></div>
+</div>
+</section>
+
+<section class="section reveal" id="projects">
+<div class="section-head"><span class="eyebrow">03 / Избранные работы</span><h2>Идеи, которые стали <span class="gradient-text">проектами.</span></h2><p class="lead">Примеры образовательных и творческих разработок. Описания отражают заявленные концепции проектов.</p></div>
+<div class="project-grid">
+<article class="project"><div class="project-top p1"><span>⌘</span></div><div class="project-body"><span class="project-type">Интерактивное обучение</span><h3>MATRIX CLASSROOM</h3><p>Образовательный интерактивный сайт в формате цифрового Escape Room. Тема — профессиональные ценности программы «Адал азамат».</p><div class="chips"><span class="chip">HTML</span><span class="chip">Интерактив</span><span class="chip">Геймификация</span></div></div></article>
+<article class="project"><div class="project-top p2"><span>💧</span></div><div class="project-body"><span class="project-type">Экологическое образование</span><h3>«Мой водный след»</h3><p>Идея интерактивного сайта экологической направленности с калькулятором водного следа.</p><div class="chips"><span class="chip">HTML</span><span class="chip">Экология</span><span class="chip">Калькулятор</span></div></div></article>
+<article class="project"><div class="project-top p3"><span>🔎</span></div><div class="project-body"><span class="project-type">Образовательная игра</span><h3>DETECTIVE ТЕҢГЕ</h3><p>Интерактивная идея к празднованию Дня национальной валюты. Игровая подача материалов о тенге.</p><div class="chips"><span class="chip">Веб-дизайн</span><span class="chip">Викторина</span><span class="chip">История</span></div></div></article>
+<article class="project"><div class="project-top p4"><span>♥</span></div><div class="project-body"><span class="project-type">Социальная инициатива</span><h3>«Стена добрых слов»</h3><p>Концепция интерактивной стены пожеланий для студентов с добавлением слов на общем экране.</p><div class="chips"><span class="chip">HTML</span><span class="chip">JavaScript</span><span class="chip">Интерактивная доска</span></div></div></article>
+<article class="project"><div class="project-top p2"><span>❄</span></div><div class="project-body"><span class="project-type">Творческий мультимедиа-проект</span><h3>«Зимнее чудо — 2027»</h3><p>Новогодний мультфильм в технике 2D Cut-out Stop Motion с персонажами и отдельными элементами для покадровой анимации.</p><div class="chips"><span class="chip">Stop Motion</span><span class="chip">2D Cut-out</span><span class="chip">Анимация</span></div></div></article>
+<article class="project"><div class="project-top p1"><span>✧</span></div><div class="project-body"><span class="project-type">Профориентация</span><h3>Цифровые материалы колледжа</h3><p>Подготовка идей для профориентации, презентаций, интерактивных мероприятий и представления профессий.</p><div class="chips"><span class="chip">Дизайн</span><span class="chip">Презентации</span><span class="chip">Образование</span></div></div></article>
+</div>
+</section>
+
+<section class="section reveal" id="path">
+<div class="section-head"><span class="eyebrow">04 / Профессиональный фокус</span><h2>Что для меня <span class="gradient-text">важно.</span></h2><p class="lead">Ключевые направления работы и развития, которые объединяют мои образовательные инициативы.</p></div>
+<div class="timeline">
+<div class="time-item"><h3>Практическое обучение</h3><p>Учебные задания, мастер-классы и проекты, в которых студенты применяют знания на практике.</p></div>
+<div class="time-item"><h3>Цифровая трансформация образования</h3><p>Облачные технологии, цифровые платформы и искусственный интеллект в учебном процессе.</p></div>
+<div class="time-item"><h3>Профессиональные ценности</h3><p>Честность, трудолюбие, ответственность, справедливость и профессионализм в рамках «Адал азамат».</p></div>
+<div class="time-item"><h3>Творчество и мультимедиа</h3><p>Визуальные материалы, анимация и интерактивные форматы для вовлечения студентов.</p></div>
+</div>
+</section>
+
+<section class="section reveal">
+<div class="section-head"><span class="eyebrow">05 / Инфографика</span><h2>Карта профессиональных <span class="gradient-text">интересов.</span></h2><p class="lead">Схематичное представление направлений, на которых сосредоточены проекты портфолио. Это не оценка квалификации.</p></div>
+<div class="infographic">
+<div class="info-card"><div class="ring" style="--pct:90"><b>01</b></div><h3>Цифровое образование</h3><p>Учебные сайты и ресурсы</p></div>
+<div class="info-card"><div class="ring" style="--pct:78"><b>02</b></div><h3>Интерактивность</h3><p>Игры и вовлечение</p></div>
+<div class="info-card"><div class="ring" style="--pct:72"><b>03</b></div><h3>Мультимедиа</h3><p>Дизайн и анимация</p></div>
+</div>
+<p class="note">Показатели в кольцах — условные визуальные маркеры разделов, а не проценты владения навыками или измеренные результаты.</p>
+</section>
+
+<section class="section reveal" id="contact">
+<div class="contact"><span class="eyebrow">06 / Связь</span><h2>Открыта к новым идеям и <span class="gradient-text">сотрудничеству.</span></h2><p>Здесь можно разместить рабочую почту, ссылки на профессиональные страницы и материалы проектов.</p><div class="actions"><a class="btn primary" href="mailto:">Добавить электронную почту ↗</a><a class="btn" href="#top">В начало ↑</a></div></div>
+</section>
+<footer class="footer"><span>© <span id="year"></span> Профессиональное портфолио</span><span>Создано с идеей, кодом и вниманием к деталям ✦</span></footer>
+</main>
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+const theme=document.getElementById('theme');
+theme.addEventListener('click',()=>{const light=document.body.classList.toggle('light');theme.setAttribute('aria-pressed',String(light));theme.textContent=light?'☾ Тёмная тема':'☼ Тема';});
+const style=document.createElement('style');
+style.textContent=`body.light{--bg:#f4f5ff;--surface:#fff;--surface2:#ececff;--ink:#19172f;--muted:#65627e;--line:#28204a20;background:var(--bg);color:var(--ink)}body.light header{background:#f4f5ffdf}body.light .navlinks{color:#65627e}body.light .panel,body.light .project,body.light .skill,body.light .info-card,body.light .time-item{background:#fff}body.light .halo-inner{background:radial-gradient(circle at 35% 25%,#e6ddff,#f8f8ff 68%)}body.light .float-card{background:#fff;color:#19172f}body.light .chip{color:#514d70}body.light .theme,body.light .menu{color:#19172f;background:#fff}body.light .contact{color:#fff}body.light .contact p{color:#e4e7ff}`;
+document.head.appendChild(style);
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible','revealed');observer.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal,.skill').forEach(el=>observer.observe(el));
+document.getElementById('year').textContent=new Date().getFullYear();
+const topBtn=document.getElementById('toTop');window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>500));topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
